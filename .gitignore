@@ -1,0 +1,10 @@
+cd "C:\ProgramData\Jenkins\.jenkins\workspace\RL Trading"
+
+echo __pycache__/ > .gitignore
+echo *.pyc >> .gitignore
+echo venv/ >> .gitignore
+echo ENV/ >> .gitignore
+echo env/ >> .gitignore
+echo *.egg-info/ >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
